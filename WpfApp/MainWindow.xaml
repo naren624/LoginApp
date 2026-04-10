@@ -15,18 +15,18 @@
             <TextBlock Text="Name" FontWeight="Bold"/>
             <TextBox Name="txtName" Margin="0,5"/>
 
-            <!-- Email -->
+            <!-- email -->
             <TextBlock Text="Email" FontWeight="Bold"/>
             <TextBox Name="txtEmail" Margin="0,5"/>
 
-            <!-- Password -->
+            <!-- password -->
             <TextBlock Text="Password" FontWeight="Bold"/>
             <PasswordBox Name="txtPassword" Margin="0,5"/>
 
-            <!-- Login Button -->
+            <!-- login Button -->
             <Button Name="btnLogin" Content="Login" Click="BtnLoginClick" Margin="0,15" BorderThickness="0" Background="LightBlue"/>
            
-            <!-- Message -->
+            <!-- message -->
             <TextBlock Name="lblMessage" Foreground="Red" FontWeight="Bold"/>
 
         </StackPanel>
